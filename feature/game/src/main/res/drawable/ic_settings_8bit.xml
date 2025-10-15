@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Prosty trybik 8-bit z 6 zębami -->
+    <!-- Ząb górny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,2h4v2h-4z" />
+    
+    <!-- Ząb prawy górny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,5h2v4h-2z" />
+    
+    <!-- Ząb prawy dolny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,15h2v4h-2z" />
+    
+    <!-- Ząb dolny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,20h4v2h-4z" />
+    
+    <!-- Ząb lewy dolny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5,15h2v4h-2z" />
+    
+    <!-- Ząb lewy górny -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5,5h2v4h-2z" />
+    
+    <!-- Środkowe koło trybika -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,8h8v8h-8z" />
+    
+    <!-- Otwór w środku -->
+    <path
+        android:fillColor="#000033"
+        android:pathData="M10,10h4v4h-4z" />
+    
+</vector>

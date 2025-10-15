@@ -1,0 +1,15 @@
+root = true
+
+[*.{kt,kts}]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.{kt,kts}]
+# Ktlint rules
+ktlint_standard_function-naming = enabled
+ktlint_standard_compose-function-naming = enabled
+ktlint_standard_wildcard-imports = disabled

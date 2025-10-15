@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">Förstör alla tegelstenar och gå vidare till nästa nivå!</string>
+    <string name="start_game">STARTA SPEL</string>
+    <string name="show_ranking">RANKNING</string>
+    <string name="back_to_menu">Tillbaka till menyn</string>
+    <string name="back">TILLBAKA</string>
+    
+    <string name="settings_title">INSTÄLLNINGAR</string>
+    <string name="settings_sound">LJUD</string>
+    <string name="settings_vibration">VIBRATION</string>
+    <string name="settings_difficulty">SVÅRIGHET</string>
+    <string name="settings_sound_effects">Ljudeffekter</string>
+    <string name="settings_sound_effects_desc">Aktivera/inaktivera spelljud</string>
+    <string name="settings_music">Musik</string>
+    <string name="settings_music_desc">Aktivera/inaktivera bakgrundsmusik</string>
+    <string name="settings_vibration_desc">Aktivera/inaktivera vibrationer under spelet</string>
+    <string name="settings_vibrations">Vibrationer</string>
+    <string name="settings_save">SPARA</string>
+    <string name="settings_logout">LOGGA UT</string>
+    
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_over_score_label">Din poäng:</string>
+    <string name="game_over_time_label">Speltid: %1$ds</string>
+    
+    <string name="difficulty_easy">LÄTT</string>
+    <string name="difficulty_medium">MEDEL</string>
+    <string name="difficulty_hard">SVÅR</string>
+    
+    <string name="hud_score">POÄNG %1$d</string>
+    <string name="hud_lives">LIV %1$d</string>
+    <string name="hud_level">NIV %1$d</string>
+    <string name="hud_time">TID %1$d</string>
+    
+    <string name="game_over">GAME OVER</string>
+    <string name="game_over_score">POÄNG</string>
+    <string name="game_over_time">TID %1$ds</string>
+    <string name="game_over_continue">FORTSÄTT</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">PAUSAD</string>
+    <string name="pause_resume">ÅTERUPPTA</string>
+    <string name="pause_exit">AVSLUTA</string>
+    
+    <string name="exit_dialog_title">AVSLUTA SPELET?</string>
+    <string name="exit_dialog_message">Dina framsteg kommer att förloras</string>
+    <string name="exit_dialog_yes">JA</string>
+    <string name="exit_dialog_no">NEJ</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">NIV+</string>
+    <string name="debug_add_ball">BOLL+</string>
+    <string name="debug_add_life">LIV+</string>
+    <string name="debug_remove_life">LIV-</string>
+</resources>
+

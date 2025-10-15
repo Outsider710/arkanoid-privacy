@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">ゲームを開始するにはサインインしてください</string>
+    <string name="email_hint">メールアドレス</string>
+    <string name="password_hint">パスワード</string>
+    <string name="sign_in">サインイン</string>
+    <string name="sign_up">登録</string>
+    <string name="sign_out">サインアウト</string>
+    <string name="error_invalid_email">無効なメールアドレス</string>
+    <string name="error_invalid_password">パスワードは6文字以上である必要があります</string>
+    <string name="error_sign_in_failed">サインインに失敗しました</string>
+    <string name="error_sign_up_failed">登録に失敗しました</string>
+    <string name="error_loading_ranking">ランキングの読み込みエラー</string>
+    <string name="ranking_title">ランキング</string>
+    <string name="ranking_subtitle">最高のプレイヤースコア</string>
+    <string name="refresh">更新</string>
+    <string name="position">順位</string>
+    <string name="player">プレイヤー</string>
+    <string name="score">スコア</string>
+    <string name="no_ranking_data">ランキングデータがありません</string>
+    <string name="loading">読み込み中...</string>
+    <string name="login_title">ログイン</string>
+    <string name="play_as_guest">ゲストとしてプレイ</string>
+    <string name="auth_features_title">アカウント機能</string>
+    <string name="auth_features_text">サインインしてスコアを保存し、他のプレイヤーと競い合う</string>
+    <string name="error_required_fields">すべてのフィールドが必須です</string>
+    <string name="ranking_error_title">ランキングエラー</string>
+    <string name="try_again">再試行</string>
+    <string name="no_scores_title">スコアなし</string>
+    <string name="no_scores_subtitle">まだ誰もプレイしていません</string>
+    <string name="level_prefix">レベル</string>
+    <string name="points_suffix">ポイント</string>
+    <string name="sign_up_title">登録</string>
+    <string name="create_account">アカウント作成</string>
+    <string name="sign_up_subtitle">フォームに入力して新しいアカウントを作成してください</string>
+    <string name="sign_up_form_title">登録データ</string>
+    <string name="display_name_hint">ユーザー名</string>
+    <string name="create_account_button">アカウント作成</string>
+    <string name="back_to_login">ログインに戻る</string>
+</resources>
+
+

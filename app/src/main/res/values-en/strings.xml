@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 Arkanoid Game</string>
+    <string name="game_coming_soon">Game coming soon!</string>
+    <string name="show_ranking">View ranking</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">Sign in to play and track your scores!</string>
+    <string name="login_title">Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="play_as_guest">Play as guest</string>
+    <string name="auth_features_title">App features:</string>
+    <string name="auth_features_text">• Save best scores\n• Global player ranking\n• Clean Architecture\n• Firebase Authentication\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 Ranking</string>
+    <string name="loading_ranking">Loading ranking…</string>
+    <string name="ranking_error_title">Ranking loading error</string>
+    <string name="try_again">Try again</string>
+    <string name="no_scores_title">No scores</string>
+    <string name="no_scores_subtitle">Be the first player in the ranking!</string>
+    <string name="level_prefix">Level</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">Email and password are required</string>
+    <string name="error_sign_in_failed">Sign in failed</string>
+    <string name="error_sign_up_failed">Sign up failed</string>
+    <string name="error_loading_ranking">Failed to load ranking</string>
+</resources>
+
+

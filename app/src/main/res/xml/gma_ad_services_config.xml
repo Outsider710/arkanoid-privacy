@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AdMob Ad Services Configuration -->
+<!-- This file resolves the manifest merger conflict between AdMob and Firebase Analytics -->
+<ad-services-config>
+    <!-- AdMob configuration takes precedence -->
+</ad-services-config>
+

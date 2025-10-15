@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 아르카노이드 게임</string>
+    <string name="game_coming_soon">게임 곧 출시!</string>
+    <string name="show_ranking">순위 보기</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">로그인하여 게임을 플레이하고 점수를 추적하세요!</string>
+    <string name="login_title">로그인</string>
+    <string name="email_hint">이메일</string>
+    <string name="password_hint">비밀번호</string>
+    <string name="sign_in">로그인</string>
+    <string name="sign_up">가입</string>
+    <string name="play_as_guest">게스트로 플레이</string>
+    <string name="auth_features_title">앱 기능:</string>
+    <string name="auth_features_text">• 최고 점수 저장\n• 글로벌 플레이어 순위\n• 클린 아키텍처\n• Firebase 인증\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 순위</string>
+    <string name="loading_ranking">순위 로딩 중…</string>
+    <string name="ranking_error_title">순위 로딩 오류</string>
+    <string name="try_again">다시 시도</string>
+    <string name="no_scores_title">점수 없음</string>
+    <string name="no_scores_subtitle">순위의 첫 번째 플레이어가 되세요!</string>
+    <string name="level_prefix">레벨</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">이메일과 비밀번호가 필요합니다</string>
+    <string name="error_sign_in_failed">로그인 실패</string>
+    <string name="error_sign_up_failed">가입 실패</string>
+    <string name="error_loading_ranking">순위 로딩 실패</string>
+</resources>
+

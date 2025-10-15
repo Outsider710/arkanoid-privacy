@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Logga in för att starta spelet</string>
+    <string name="email_hint">E-post</string>
+    <string name="password_hint">Lösenord</string>
+    <string name="sign_in">Logga in</string>
+    <string name="sign_up">Registrera</string>
+    <string name="sign_out">Logga ut</string>
+    <string name="error_invalid_email">Ogiltig e-postadress</string>
+    <string name="error_invalid_password">Lösenord måste vara minst 6 tecken</string>
+    <string name="error_sign_in_failed">Inloggning misslyckades</string>
+    <string name="error_sign_up_failed">Registrering misslyckades</string>
+    <string name="error_loading_ranking">Fel vid laddning av rankning</string>
+    <string name="ranking_title">Rankning</string>
+    <string name="ranking_subtitle">Bästa spelarnas poäng</string>
+    <string name="refresh">Uppdatera</string>
+    <string name="position">Position</string>
+    <string name="player">Spelare</string>
+    <string name="score">Poäng</string>
+    <string name="no_ranking_data">Inga rankningsdata</string>
+    <string name="loading">Laddar...</string>
+    <string name="login_title">Inloggning</string>
+    <string name="play_as_guest">Spela som gäst</string>
+    <string name="auth_features_title">Kontofunktioner</string>
+    <string name="auth_features_text">Logga in för att spara poäng och tävla med andra spelare</string>
+    <string name="error_required_fields">Alla fält är obligatoriska</string>
+    <string name="ranking_error_title">Rankningsfel</string>
+    <string name="try_again">Försök igen</string>
+    <string name="no_scores_title">Inga poäng</string>
+    <string name="no_scores_subtitle">Ingen har spelat än</string>
+    <string name="level_prefix">Nivå</string>
+    <string name="points_suffix">poäng</string>
+    <string name="sign_up_title">Registrering</string>
+    <string name="create_account">Skapa konto</string>
+    <string name="sign_up_subtitle">Fyll i formuläret för att skapa ett nytt konto</string>
+    <string name="sign_up_form_title">Registreringsdata</string>
+    <string name="display_name_hint">Användarnamn</string>
+    <string name="create_account_button">Skapa konto</string>
+    <string name="back_to_login">Tillbaka till inloggning</string>
+</resources>
+
+

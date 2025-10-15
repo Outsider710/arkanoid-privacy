@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 アルカノイドゲーム</string>
+    <string name="game_coming_soon">ゲーム近日公開！</string>
+    <string name="show_ranking">ランキングを見る</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">サインインしてプレイし、スコアを追跡しましょう！</string>
+    <string name="login_title">ログイン</string>
+    <string name="email_hint">メールアドレス</string>
+    <string name="password_hint">パスワード</string>
+    <string name="sign_in">サインイン</string>
+    <string name="sign_up">登録</string>
+    <string name="play_as_guest">ゲストとしてプレイ</string>
+    <string name="auth_features_title">アプリ機能：</string>
+    <string name="auth_features_text">• 最高スコアを保存\n• グローバルプレイヤーランキング\n• クリーンアーキテクチャ\n• Firebase認証\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 ランキング</string>
+    <string name="loading_ranking">ランキング読み込み中…</string>
+    <string name="ranking_error_title">ランキング読み込みエラー</string>
+    <string name="try_again">再試行</string>
+    <string name="no_scores_title">スコアなし</string>
+    <string name="no_scores_subtitle">ランキングの最初のプレイヤーになりましょう！</string>
+    <string name="level_prefix">レベル</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">メールアドレスとパスワードが必要です</string>
+    <string name="error_sign_in_failed">サインインに失敗しました</string>
+    <string name="error_sign_up_failed">登録に失敗しました</string>
+    <string name="error_loading_ranking">ランキングの読み込みに失敗しました</string>
+</resources>
+

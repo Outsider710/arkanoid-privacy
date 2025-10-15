@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Inicia sesión para comenzar el juego</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="sign_up">Registrarse</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="error_invalid_email">Dirección de correo electrónico no válida</string>
+    <string name="error_invalid_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_sign_in_failed">Error al iniciar sesión</string>
+    <string name="error_sign_up_failed">Error al registrarse</string>
+    <string name="error_loading_ranking">Error al cargar clasificación</string>
+    <string name="ranking_title">Clasificación</string>
+    <string name="ranking_subtitle">Mejores puntuaciones de jugadores</string>
+    <string name="refresh">Actualizar</string>
+    <string name="position">Posición</string>
+    <string name="player">Jugador</string>
+    <string name="score">Puntuación</string>
+    <string name="no_ranking_data">Sin datos de clasificación</string>
+    <string name="loading">Cargando...</string>
+    <string name="login_title">Inicio de sesión</string>
+    <string name="play_as_guest">Jugar como invitado</string>
+    <string name="auth_features_title">Funciones de cuenta</string>
+    <string name="auth_features_text">Inicia sesión para guardar puntuaciones y competir con otros jugadores</string>
+    <string name="error_required_fields">Todos los campos son obligatorios</string>
+    <string name="ranking_error_title">Error de clasificación</string>
+    <string name="try_again">Intentar de nuevo</string>
+    <string name="no_scores_title">Sin puntuaciones</string>
+    <string name="no_scores_subtitle">Nadie ha jugado todavía</string>
+    <string name="level_prefix">Nivel</string>
+    <string name="points_suffix">puntos</string>
+    <string name="sign_up_title">Registro</string>
+    <string name="create_account">Crear cuenta</string>
+    <string name="sign_up_subtitle">Completa el formulario para crear una nueva cuenta</string>
+    <string name="sign_up_form_title">Datos de registro</string>
+    <string name="display_name_hint">Nombre de usuario</string>
+    <string name="create_account_button">Crear cuenta</string>
+    <string name="back_to_login">Volver al inicio de sesión</string>
+</resources>
+

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Melden Sie sich an, um das Spiel zu starten</string>
+    <string name="email_hint">E-Mail</string>
+    <string name="password_hint">Passwort</string>
+    <string name="sign_in">Anmelden</string>
+    <string name="sign_up">Registrieren</string>
+    <string name="sign_out">Abmelden</string>
+    <string name="error_invalid_email">Ungültige E-Mail-Adresse</string>
+    <string name="error_invalid_password">Passwort muss mindestens 6 Zeichen lang sein</string>
+    <string name="error_sign_in_failed">Anmeldung fehlgeschlagen</string>
+    <string name="error_sign_up_failed">Registrierung fehlgeschlagen</string>
+    <string name="error_loading_ranking">Fehler beim Laden der Rangliste</string>
+    <string name="ranking_title">Rangliste</string>
+    <string name="ranking_subtitle">Beste Spielerbewertungen</string>
+    <string name="refresh">Aktualisieren</string>
+    <string name="position">Position</string>
+    <string name="player">Spieler</string>
+    <string name="score">Punktzahl</string>
+    <string name="no_ranking_data">Keine Ranglistendaten</string>
+    <string name="loading">Wird geladen...</string>
+    <string name="login_title">Anmeldung</string>
+    <string name="play_as_guest">Als Gast spielen</string>
+    <string name="auth_features_title">Konto-Funktionen</string>
+    <string name="auth_features_text">Melden Sie sich an, um Punkte zu speichern und mit anderen Spielern zu konkurrieren</string>
+    <string name="error_required_fields">Alle Felder sind erforderlich</string>
+    <string name="ranking_error_title">Ranglisten-Fehler</string>
+    <string name="try_again">Erneut versuchen</string>
+    <string name="no_scores_title">Keine Ergebnisse</string>
+    <string name="no_scores_subtitle">Noch niemand hat gespielt</string>
+    <string name="level_prefix">Level</string>
+    <string name="points_suffix">Punkte</string>
+    <string name="sign_up_title">Registrierung</string>
+    <string name="create_account">Konto erstellen</string>
+    <string name="sign_up_subtitle">Füllen Sie das Formular aus, um ein neues Konto zu erstellen</string>
+    <string name="sign_up_form_title">Registrierungsdaten</string>
+    <string name="display_name_hint">Benutzername</string>
+    <string name="create_account_button">Konto erstellen</string>
+    <string name="back_to_login">Zurück zur Anmeldung</string>
+</resources>
+
+

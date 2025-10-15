@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">دمر جميع الطوب وانتقل إلى المستوى التالي!</string>
+    <string name="start_game">ابدأ اللعبة</string>
+    <string name="show_ranking">الترتيب</string>
+    <string name="back_to_menu">العودة للقائمة</string>
+    <string name="back">رجوع</string>
+    
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_sound">الصوت</string>
+    <string name="settings_vibration">الاهتزاز</string>
+    <string name="settings_difficulty">الصعوبة</string>
+    <string name="settings_sound_effects">المؤثرات الصوتية</string>
+    <string name="settings_sound_effects_desc">تفعيل/إلغاء أصوات اللعبة</string>
+    <string name="settings_music">الموسيقى</string>
+    <string name="settings_music_desc">تفعيل/إلغاء الموسيقى الخلفية</string>
+    <string name="settings_vibration_desc">تفعيل/إلغاء الاهتزاز أثناء اللعب</string>
+    <string name="settings_vibrations">الاهتزاز</string>
+    <string name="settings_save">حفظ الإعدادات</string>
+    <string name="settings_logout">تسجيل الخروج</string>
+    
+    <string name="game_over_title">انتهت اللعبة</string>
+    <string name="game_over_score_label">نقاطك:</string>
+    <string name="game_over_time_label">وقت اللعب: %1$dث</string>
+    
+    <string name="difficulty_easy">سهل</string>
+    <string name="difficulty_medium">متوسط</string>
+    <string name="difficulty_hard">صعب</string>
+    
+    <string name="hud_score">النقاط %1$d</string>
+    <string name="hud_lives">الأرواح %1$d</string>
+    <string name="hud_level">المستوى %1$d</string>
+    <string name="hud_time">الوقت %1$d</string>
+    
+    <string name="game_over">انتهت اللعبة</string>
+    <string name="game_over_score">النقاط</string>
+    <string name="game_over_time">الوقت %1$dث</string>
+    <string name="game_over_continue">متابعة</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">متوقف مؤقتاً</string>
+    <string name="pause_resume">استئناف</string>
+    <string name="pause_exit">خروج</string>
+    
+    <string name="exit_dialog_title">الخروج من اللعبة؟</string>
+    <string name="exit_dialog_message">سيتم فقدان تقدمك</string>
+    <string name="exit_dialog_yes">نعم</string>
+    <string name="exit_dialog_no">لا</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">المستوى+</string>
+    <string name="debug_add_ball">الكرة+</string>
+    <string name="debug_add_life">الروح+</string>
+    <string name="debug_remove_life">الروح-</string>
+</resources>
+

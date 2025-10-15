@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">Уничтожь все кирпичи и перейди на следующий уровень!</string>
+    <string name="start_game">НАЧАТЬ ИГРУ</string>
+    <string name="show_ranking">РЕЙТИНГ</string>
+    <string name="back_to_menu">Вернуться в меню</string>
+    <string name="back">НАЗАД</string>
+    
+    <string name="settings_title">НАСТРОЙКИ</string>
+    <string name="settings_sound">ЗВУК</string>
+    <string name="settings_vibration">ВИБРАЦИЯ</string>
+    <string name="settings_difficulty">СЛОЖНОСТЬ</string>
+    <string name="settings_sound_effects">Звуковые эффекты</string>
+    <string name="settings_sound_effects_desc">Включить/выключить звуки игры</string>
+    <string name="settings_music">Музыка</string>
+    <string name="settings_music_desc">Включить/выключить фоновую музыку</string>
+    <string name="settings_vibration_desc">Включить/выключить вибрацию во время игры</string>
+    <string name="settings_vibrations">Вибрация</string>
+    <string name="settings_save">СОХРАНИТЬ</string>
+    <string name="settings_logout">ВЫЙТИ</string>
+    
+    <string name="game_over_title">ИГРА ОКОНЧЕНА</string>
+    <string name="game_over_score_label">Ваш счет:</string>
+    <string name="game_over_time_label">Время игры: %1$dс</string>
+    
+    <string name="difficulty_easy">ЛЕГКО</string>
+    <string name="difficulty_medium">СРЕДНЕ</string>
+    <string name="difficulty_hard">СЛОЖНО</string>
+    
+    <string name="hud_score">СЧЕТ %1$d</string>
+    <string name="hud_lives">ЖИЗНИ %1$d</string>
+    <string name="hud_level">УР %1$d</string>
+    <string name="hud_time">ВРЕМЯ %1$d</string>
+    
+    <string name="game_over">ИГРА ОКОНЧЕНА</string>
+    <string name="game_over_score">СЧЕТ</string>
+    <string name="game_over_time">ВРЕМЯ %1$dс</string>
+    <string name="game_over_continue">ПРОДОЛЖИТЬ</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">ПАУЗА</string>
+    <string name="pause_resume">ПРОДОЛЖИТЬ</string>
+    <string name="pause_exit">ВЫХОД</string>
+    
+    <string name="exit_dialog_title">ВЫЙТИ ИЗ ИГРЫ?</string>
+    <string name="exit_dialog_message">Ваш прогресс будет потерян</string>
+    <string name="exit_dialog_yes">ДА</string>
+    <string name="exit_dialog_no">НЕТ</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">УР+</string>
+    <string name="debug_add_ball">МЯЧ+</string>
+    <string name="debug_add_life">ЖИЗНЬ+</string>
+    <string name="debug_remove_life">ЖИЗНЬ-</string>
+</resources>
+

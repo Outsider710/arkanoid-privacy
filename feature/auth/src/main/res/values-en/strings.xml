@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Sign in to start the game</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_sign_in_failed">Sign in failed</string>
+    <string name="error_sign_up_failed">Sign up failed</string>
+    <string name="error_loading_ranking">Error loading ranking</string>
+    <string name="ranking_title">Ranking</string>
+    <string name="ranking_subtitle">Best player scores</string>
+    <string name="refresh">Refresh</string>
+    <string name="position">Position</string>
+    <string name="player">Player</string>
+    <string name="score">Score</string>
+    <string name="no_ranking_data">No ranking data</string>
+    <string name="loading">Loading...</string>
+    <string name="login_title">Login</string>
+    <string name="play_as_guest">Play as guest</string>
+    <string name="auth_features_title">Account features</string>
+    <string name="auth_features_text">Sign in to save scores and compete with other players</string>
+    <string name="error_required_fields">All fields are required</string>
+    <string name="ranking_error_title">Ranking error</string>
+    <string name="try_again">Try again</string>
+    <string name="no_scores_title">No scores</string>
+    <string name="no_scores_subtitle">Nobody has played yet</string>
+    <string name="level_prefix">Level</string>
+    <string name="points_suffix">points</string>
+    <string name="sign_up_title">Registration</string>
+    <string name="create_account">Create account</string>
+    <string name="sign_up_subtitle">Fill out the form to create a new account</string>
+    <string name="sign_up_form_title">Registration data</string>
+    <string name="display_name_hint">Username</string>
+    <string name="create_account_button">Create account</string>
+    <string name="back_to_login">Back to login</string>
+</resources>
+
+

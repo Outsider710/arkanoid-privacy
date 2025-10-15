@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Log in om het spel te starten</string>
+    <string name="email_hint">E-mail</string>
+    <string name="password_hint">Wachtwoord</string>
+    <string name="sign_in">Inloggen</string>
+    <string name="sign_up">Registreren</string>
+    <string name="sign_out">Uitloggen</string>
+    <string name="error_invalid_email">Ongeldig e-mailadres</string>
+    <string name="error_invalid_password">Wachtwoord moet minimaal 6 tekens bevatten</string>
+    <string name="error_sign_in_failed">Inloggen mislukt</string>
+    <string name="error_sign_up_failed">Registratie mislukt</string>
+    <string name="error_loading_ranking">Fout bij laden van ranglijst</string>
+    <string name="ranking_title">Ranglijst</string>
+    <string name="ranking_subtitle">Beste spelerscores</string>
+    <string name="refresh">Vernieuwen</string>
+    <string name="position">Positie</string>
+    <string name="player">Speler</string>
+    <string name="score">Score</string>
+    <string name="no_ranking_data">Geen ranglijstgegevens</string>
+    <string name="loading">Laden...</string>
+    <string name="login_title">Inloggen</string>
+    <string name="play_as_guest">Spelen als gast</string>
+    <string name="auth_features_title">Accountfuncties</string>
+    <string name="auth_features_text">Log in om scores op te slaan en te concurreren met andere spelers</string>
+    <string name="error_required_fields">Alle velden zijn verplicht</string>
+    <string name="ranking_error_title">Ranglijstfout</string>
+    <string name="try_again">Opnieuw proberen</string>
+    <string name="no_scores_title">Geen scores</string>
+    <string name="no_scores_subtitle">Niemand heeft nog gespeeld</string>
+    <string name="level_prefix">Level</string>
+    <string name="points_suffix">punten</string>
+    <string name="sign_up_title">Registratie</string>
+    <string name="create_account">Account aanmaken</string>
+    <string name="sign_up_subtitle">Vul het formulier in om een nieuw account aan te maken</string>
+    <string name="sign_up_form_title">Registratiegegevens</string>
+    <string name="display_name_hint">Gebruikersnaam</string>
+    <string name="create_account_button">Account aanmaken</string>
+    <string name="back_to_login">Terug naar inloggen</string>
+</resources>
+
+

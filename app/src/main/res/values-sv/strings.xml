@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 Arkanoid Spel</string>
+    <string name="game_coming_soon">Spelet kommer snart!</string>
+    <string name="show_ranking">Visa rankning</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">Logga in för att spela och spåra dina poäng!</string>
+    <string name="login_title">Logga in</string>
+    <string name="email_hint">E-post</string>
+    <string name="password_hint">Lösenord</string>
+    <string name="sign_in">Logga in</string>
+    <string name="sign_up">Registrera</string>
+    <string name="play_as_guest">Spela som gäst</string>
+    <string name="auth_features_title">App-funktioner:</string>
+    <string name="auth_features_text">• Spara bästa poäng\n• Global spelarrankning\n• Ren arkitektur\n• Firebase-autentisering\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 Rankning</string>
+    <string name="loading_ranking">Laddar rankning…</string>
+    <string name="ranking_error_title">Fel vid laddning av rankning</string>
+    <string name="try_again">Försök igen</string>
+    <string name="no_scores_title">Inga poäng</string>
+    <string name="no_scores_subtitle">Bli den första spelaren i rankningen!</string>
+    <string name="level_prefix">Nivå</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">E-post och lösenord krävs</string>
+    <string name="error_sign_in_failed">Inloggning misslyckades</string>
+    <string name="error_sign_up_failed">Registrering misslyckades</string>
+    <string name="error_loading_ranking">Kunde inte ladda rankning</string>
+</resources>
+

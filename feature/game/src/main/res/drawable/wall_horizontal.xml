@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pozioma ściana - metaliczna z teksturą -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    
+    <!-- Główny kolor ściany -->
+    <solid android:color="#C0C0C0" />
+    
+    <!-- Ramka dla efektu 3D -->
+    <stroke 
+        android:width="2dp" 
+        android:color="#A0A0A0" />
+    
+    <!-- Gradient dla efektu metalicznego -->
+    <gradient
+        android:type="linear"
+        android:angle="0"
+        android:startColor="#E0E0E0"
+        android:centerColor="#C0C0C0"
+        android:endColor="#A0A0A0" />
+        
+</shape>

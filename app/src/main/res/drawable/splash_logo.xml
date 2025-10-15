@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Retro Arkanoid splash logo -->
+    
+    <!-- Outer glow box -->
+    <path
+        android:fillColor="#000066"
+        android:pathData="M20,20h160v160h-160z"/>
+    
+    <!-- Colorful bricks -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M30,40h30v12h-30z
+                     M65,40h30v12h-30z
+                     M100,40h30v12h-30z
+                     M135,40h30v12h-30z"/>
+    
+    <path
+        android:fillColor="#FF6600"
+        android:pathData="M30,55h30v12h-30z
+                     M65,55h30v12h-30z
+                     M100,55h30v12h-30z
+                     M135,55h30v12h-30z"/>
+    
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M30,70h30v12h-30z
+                     M65,70h30v12h-30z
+                     M100,70h30v12h-30z
+                     M135,70h30v12h-30z"/>
+    
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M30,85h30v12h-30z
+                     M65,85h30v12h-30z
+                     M100,85h30v12h-30z
+                     M135,85h30v12h-30z"/>
+    
+    <!-- White ball -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,110c0,-8.3 6.7,-15 15,-15s15,6.7 15,15s-6.7,15 -15,15S95,118.3 95,110z"/>
+    
+    <!-- Ball highlight -->
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M102,105c0,-2.2 1.8,-4 4,-4s4,1.8 4,4s-1.8,4 -4,4S102,107.2 102,105z"/>
+    
+    <!-- White paddle with green stripe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,145h60v15h-60z"/>
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M70,145h60v4h-60z"/>
+    
+    <!-- White border -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M20,20h160v160h-160z"/>
+    
+</vector>
+

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tło gry - ciemny niebieski z wzorem diamentów -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    
+    <!-- Główny kolor tła -->
+    <solid android:color="#000033" />
+    
+    <!-- Gradient dla głębi -->
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#000044"
+        android:centerColor="#000033"
+        android:endColor="#000022" />
+        
+</shape>

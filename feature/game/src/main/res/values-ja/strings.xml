@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">すべてのブロックを壊して次のレベルへ進もう！</string>
+    <string name="start_game">ゲーム開始</string>
+    <string name="show_ranking">ランキング</string>
+    <string name="back_to_menu">メニューに戻る</string>
+    <string name="back">戻る</string>
+    
+    <string name="settings_title">設定</string>
+    <string name="settings_sound">サウンド</string>
+    <string name="settings_vibration">バイブレーション</string>
+    <string name="settings_difficulty">難易度</string>
+    <string name="settings_sound_effects">効果音</string>
+    <string name="settings_sound_effects_desc">ゲームサウンドのオン/オフ</string>
+    <string name="settings_music">音楽</string>
+    <string name="settings_music_desc">バックグラウンド音楽のオン/オフ</string>
+    <string name="settings_vibration_desc">ゲーム中のバイブレーションのオン/オフ</string>
+    <string name="settings_vibrations">バイブレーション</string>
+    <string name="settings_save">設定を保存</string>
+    <string name="settings_logout">ログアウト</string>
+    
+    <string name="game_over_title">ゲームオーバー</string>
+    <string name="game_over_score_label">あなたのスコア:</string>
+    <string name="game_over_time_label">プレイ時間: %1$d秒</string>
+    
+    <string name="difficulty_easy">簡単</string>
+    <string name="difficulty_medium">普通</string>
+    <string name="difficulty_hard">難しい</string>
+    
+    <string name="hud_score">スコア %1$d</string>
+    <string name="hud_lives">残機 %1$d</string>
+    <string name="hud_level">LVL %1$d</string>
+    <string name="hud_time">時間 %1$d</string>
+    
+    <string name="game_over">ゲームオーバー</string>
+    <string name="game_over_score">スコア</string>
+    <string name="game_over_time">時間 %1$d秒</string>
+    <string name="game_over_continue">続ける</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">一時停止</string>
+    <string name="pause_resume">再開</string>
+    <string name="pause_exit">終了</string>
+    
+    <string name="exit_dialog_title">ゲームを終了？</string>
+    <string name="exit_dialog_message">進行状況は失われます</string>
+    <string name="exit_dialog_yes">はい</string>
+    <string name="exit_dialog_no">いいえ</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">LVL+</string>
+    <string name="debug_add_ball">ボール+</string>
+    <string name="debug_add_life">残機+</string>
+    <string name="debug_remove_life">残機-</string>
+</resources>
+

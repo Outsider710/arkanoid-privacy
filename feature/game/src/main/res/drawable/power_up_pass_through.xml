@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Power-up: Pass Through - żółty -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    
+    <!-- Główny kolor power-up -->
+    <solid android:color="#FFFF00" />
+    
+    <!-- Ramka dla efektu 3D -->
+    <stroke 
+        android:width="2dp" 
+        android:color="#CCCC00" />
+    
+    <!-- Gradient dla efektu świecenia -->
+    <gradient
+        android:type="linear"
+        android:angle="45"
+        android:startColor="#FFFF33"
+        android:centerColor="#FFFF00"
+        android:endColor="#CCCC00" />
+        
+</shape>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">Zniszcz wszystkie cegły i przejdź na następny poziom!</string>
+    <string name="start_game">ROZPOCZNIJ GRĘ</string>
+    <string name="show_ranking">RANKING</string>
+    <string name="back_to_menu">Powrót do menu</string>
+    <string name="back">POWRÓT</string>
+    
+    <string name="settings_title">USTAWIENIA</string>
+    <string name="settings_sound">DŹWIĘK</string>
+    <string name="settings_vibration">WIBRACJA</string>
+    <string name="settings_difficulty">TRUDNOŚĆ</string>
+    <string name="settings_language">JĘZYK</string>
+    <string name="settings_language_desc">Wybierz język aplikacji</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_sound_effects">Efekty dźwiękowe</string>
+    <string name="settings_sound_effects_desc">Włącz/wyłącz dźwięki gry</string>
+    <string name="settings_music">Muzyka</string>
+    <string name="settings_music_desc">Włącz/wyłącz muzykę w tle</string>
+    <string name="settings_vibration_desc">Włącz/wyłącz wibracje podczas gry</string>
+    <string name="settings_vibrations">Wibracje</string>
+    <string name="settings_save">ZAPISZ USTAWIENIA</string>
+    <string name="settings_logout">WYLOGUJ SIĘ</string>
+    
+    <string name="game_over_title">KONIEC GRY</string>
+    <string name="game_over_score_label">Twoje punkty:</string>
+    <string name="game_over_time_label">Czas gry: %1$ds</string>
+    
+    <string name="difficulty_easy">ŁATWY</string>
+    <string name="difficulty_medium">ŚREDNI</string>
+    <string name="difficulty_hard">TRUDNY</string>
+    
+    <string name="hud_score">WYNIK %1$d</string>
+    <string name="hud_lives">ŻYCIA %1$d</string>
+    <string name="hud_level">POZ %1$d</string>
+    <string name="hud_time">CZAS %1$d</string>
+    
+    <string name="game_over">KONIEC GRY</string>
+    <string name="game_over_score">WYNIK</string>
+    <string name="game_over_time">CZAS %1$ds</string>
+    <string name="game_over_continue">KONTYNUUJ</string>
+    
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">PAUZA</string>
+    <string name="pause_resume">WZNÓW</string>
+    <string name="pause_exit">WYJDŹ</string>
+    
+    <string name="exit_dialog_title">WYJŚĆ Z GRY?</string>
+    <string name="exit_dialog_message">Postęp zostanie utracony</string>
+    <string name="exit_dialog_yes">TAK</string>
+    <string name="exit_dialog_no">NIE</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">POZ+</string>
+    <string name="debug_add_ball">PIŁKA+</string>
+    <string name="debug_add_life">ŻYCIE+</string>
+    <string name="debug_remove_life">ŻYCIE-</string>
+</resources>

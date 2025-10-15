@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 Arkanoid Spel</string>
+    <string name="game_coming_soon">Spel komt binnenkort!</string>
+    <string name="show_ranking">Ranglijst bekijken</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">Log in om te spelen en je scores bij te houden!</string>
+    <string name="login_title">Inloggen</string>
+    <string name="email_hint">E-mail</string>
+    <string name="password_hint">Wachtwoord</string>
+    <string name="sign_in">Inloggen</string>
+    <string name="sign_up">Registreren</string>
+    <string name="play_as_guest">Speel als gast</string>
+    <string name="auth_features_title">App-functies:</string>
+    <string name="auth_features_text">• Beste scores opslaan\n• Wereldwijde spelerranglijst\n• Schone architectuur\n• Firebase-authenticatie\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 Ranglijst</string>
+    <string name="loading_ranking">Ranglijst laden…</string>
+    <string name="ranking_error_title">Fout bij laden ranglijst</string>
+    <string name="try_again">Opnieuw proberen</string>
+    <string name="no_scores_title">Geen scores</string>
+    <string name="no_scores_subtitle">Wees de eerste speler in de ranglijst!</string>
+    <string name="level_prefix">Niveau</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">E-mail en wachtwoord zijn vereist</string>
+    <string name="error_sign_in_failed">Inloggen mislukt</string>
+    <string name="error_sign_up_failed">Registreren mislukt</string>
+    <string name="error_loading_ranking">Laden van ranglijst mislukt</string>
+</resources>
+

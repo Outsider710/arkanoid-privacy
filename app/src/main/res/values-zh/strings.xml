@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 打砖块游戏</string>
+    <string name="game_coming_soon">游戏即将推出！</string>
+    <string name="show_ranking">查看排行榜</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">登录以开始游戏并跟踪您的分数！</string>
+    <string name="login_title">登录</string>
+    <string name="email_hint">电子邮件</string>
+    <string name="password_hint">密码</string>
+    <string name="sign_in">登录</string>
+    <string name="sign_up">注册</string>
+    <string name="play_as_guest">以访客身份游戏</string>
+    <string name="auth_features_title">应用功能：</string>
+    <string name="auth_features_text">• 保存最佳分数\n• 全球玩家排行榜\n• 清洁架构\n• Firebase身份验证\n• Jetpack Compose UI</string>
+    
+    <string name="ranking_title">🏆 排行榜</string>
+    <string name="loading_ranking">加载排行榜…</string>
+    <string name="ranking_error_title">排行榜加载错误</string>
+    <string name="try_again">重试</string>
+    <string name="no_scores_title">无分数</string>
+    <string name="no_scores_subtitle">成为排行榜上的第一位玩家！</string>
+    <string name="level_prefix">级别</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">需要电子邮件和密码</string>
+    <string name="error_sign_in_failed">登录失败</string>
+    <string name="error_sign_up_failed">注册失败</string>
+    <string name="error_loading_ranking">加载排行榜失败</string>
+</resources>
+

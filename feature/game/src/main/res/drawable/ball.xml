@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Piłka - biała z niebieskim świeceniem -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Główny kolor piłki -->
+    <solid android:color="#FFFFFF" />
+    
+    <!-- Ramka dla efektu świecenia -->
+    <stroke 
+        android:width="3dp" 
+        android:color="#00FFFF" />
+    
+    <!-- Gradient dla efektu świecenia -->
+    <gradient
+        android:type="radial"
+        android:gradientRadius="12dp"
+        android:centerX="0.5"
+        android:centerY="0.5"
+        android:startColor="#FFFFFF"
+        android:centerColor="#E6FFFF"
+        android:endColor="#CCFFFF" />
+        
+</shape>

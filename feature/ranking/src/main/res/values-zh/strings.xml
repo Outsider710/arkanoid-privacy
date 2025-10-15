@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">登录以开始游戏</string>
+    <string name="email_hint">电子邮件</string>
+    <string name="password_hint">密码</string>
+    <string name="sign_in">登录</string>
+    <string name="sign_up">注册</string>
+    <string name="sign_out">退出</string>
+    <string name="error_invalid_email">电子邮件地址无效</string>
+    <string name="error_invalid_password">密码必须至少6个字符</string>
+    <string name="error_sign_in_failed">登录失败</string>
+    <string name="error_sign_up_failed">注册失败</string>
+    <string name="error_loading_ranking">加载排名错误</string>
+    <string name="ranking_title">排名</string>
+    <string name="ranking_subtitle">最佳玩家分数</string>
+    <string name="refresh">刷新</string>
+    <string name="position">位置</string>
+    <string name="player">玩家</string>
+    <string name="score">分数</string>
+    <string name="no_ranking_data">无排名数据</string>
+    <string name="loading">加载中...</string>
+    <string name="login_title">登录</string>
+    <string name="play_as_guest">作为访客游戏</string>
+    <string name="auth_features_title">账户功能</string>
+    <string name="auth_features_text">登录以保存分数并与其他玩家竞争</string>
+    <string name="error_required_fields">所有字段都是必需的</string>
+    <string name="ranking_error_title">排名错误</string>
+    <string name="try_again">重试</string>
+    <string name="no_scores_title">无分数</string>
+    <string name="no_scores_subtitle">还没有人玩过</string>
+    <string name="level_prefix">级别</string>
+    <string name="points_suffix">分</string>
+    <string name="sign_up_title">注册</string>
+    <string name="create_account">创建账户</string>
+    <string name="sign_up_subtitle">填写表格以创建新账户</string>
+    <string name="sign_up_form_title">注册数据</string>
+    <string name="display_name_hint">用户名</string>
+    <string name="create_account_button">创建账户</string>
+    <string name="back_to_login">返回登录</string>
+</resources>
+
+

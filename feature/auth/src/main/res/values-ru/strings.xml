@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Войдите, чтобы начать игру</string>
+    <string name="email_hint">Электронная почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="sign_up">Зарегистрироваться</string>
+    <string name="sign_out">Выйти</string>
+    <string name="error_invalid_email">Недействительный адрес электронной почты</string>
+    <string name="error_invalid_password">Пароль должен содержать не менее 6 символов</string>
+    <string name="error_sign_in_failed">Ошибка входа</string>
+    <string name="error_sign_up_failed">Ошибка регистрации</string>
+    <string name="error_loading_ranking">Ошибка загрузки рейтинга</string>
+    <string name="ranking_title">Рейтинг</string>
+    <string name="ranking_subtitle">Лучшие результаты игроков</string>
+    <string name="refresh">Обновить</string>
+    <string name="position">Позиция</string>
+    <string name="player">Игрок</string>
+    <string name="score">Счёт</string>
+    <string name="no_ranking_data">Нет данных рейтинга</string>
+    <string name="loading">Загрузка...</string>
+    <string name="login_title">Вход</string>
+    <string name="play_as_guest">Играть как гость</string>
+    <string name="auth_features_title">Функции аккаунта</string>
+    <string name="auth_features_text">Войдите, чтобы сохранять результаты и соревноваться с другими игроками</string>
+    <string name="error_required_fields">Все поля обязательны</string>
+    <string name="ranking_error_title">Ошибка рейтинга</string>
+    <string name="try_again">Попробовать снова</string>
+    <string name="no_scores_title">Нет результатов</string>
+    <string name="no_scores_subtitle">Никто ещё не играл</string>
+    <string name="level_prefix">Уровень</string>
+    <string name="points_suffix">очков</string>
+    <string name="sign_up_title">Регистрация</string>
+    <string name="create_account">Создать аккаунт</string>
+    <string name="sign_up_subtitle">Заполните форму для создания нового аккаунта</string>
+    <string name="sign_up_form_title">Регистрационные данные</string>
+    <string name="display_name_hint">Имя пользователя</string>
+    <string name="create_account_button">Создать аккаунт</string>
+    <string name="back_to_login">Вернуться ко входу</string>
+</resources>
+
+

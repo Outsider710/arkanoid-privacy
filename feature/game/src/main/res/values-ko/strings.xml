@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">모든 벽돌을 부수고 다음 레벨로 진행하세요!</string>
+    <string name="start_game">게임 시작</string>
+    <string name="show_ranking">순위</string>
+    <string name="back_to_menu">메뉴로 돌아가기</string>
+    <string name="back">뒤로</string>
+    
+    <string name="settings_title">설정</string>
+    <string name="settings_sound">소리</string>
+    <string name="settings_vibration">진동</string>
+    <string name="settings_difficulty">난이도</string>
+    <string name="settings_sound_effects">효과음</string>
+    <string name="settings_sound_effects_desc">게임 사운드 켜기/끄기</string>
+    <string name="settings_music">음악</string>
+    <string name="settings_music_desc">배경 음악 켜기/끄기</string>
+    <string name="settings_vibration_desc">게임 중 진동 켜기/끄기</string>
+    <string name="settings_vibrations">진동</string>
+    <string name="settings_save">설정 저장</string>
+    <string name="settings_logout">로그아웃</string>
+    
+    <string name="game_over_title">게임 오버</string>
+    <string name="game_over_score_label">당신의 점수:</string>
+    <string name="game_over_time_label">플레이 시간: %1$d초</string>
+    
+    <string name="difficulty_easy">쉬움</string>
+    <string name="difficulty_medium">보통</string>
+    <string name="difficulty_hard">어려움</string>
+    
+    <string name="hud_score">점수 %1$d</string>
+    <string name="hud_lives">생명 %1$d</string>
+    <string name="hud_level">레벨 %1$d</string>
+    <string name="hud_time">시간 %1$d</string>
+    
+    <string name="game_over">게임 오버</string>
+    <string name="game_over_score">점수</string>
+    <string name="game_over_time">시간 %1$d초</string>
+    <string name="game_over_continue">계속하기</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">일시정지</string>
+    <string name="pause_resume">재개</string>
+    <string name="pause_exit">나가기</string>
+    
+    <string name="exit_dialog_title">게임 종료?</string>
+    <string name="exit_dialog_message">진행 상황이 손실됩니다</string>
+    <string name="exit_dialog_yes">예</string>
+    <string name="exit_dialog_no">아니오</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">레벨+</string>
+    <string name="debug_add_ball">공+</string>
+    <string name="debug_add_life">생명+</string>
+    <string name="debug_remove_life">생명-</string>
+</resources>
+

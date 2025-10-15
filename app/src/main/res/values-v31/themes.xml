@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Splash screen theme for Android 12+ -->
+    <style name="Theme.Arkanoid.Splash" parent="Theme.SplashScreen">
+        <!-- Background color -->
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        
+        <!-- Splash screen icon -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        
+        <!-- Icon background (optional) -->
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/splash_background</item>
+        
+        <!-- Post-splash screen theme -->
+        <item name="postSplashScreenTheme">@style/Theme.Arkanoid</item>
+        
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/splash_background</item>
+        <item name="android:navigationBarColor">@color/splash_background</item>
+    </style>
+</resources>
+

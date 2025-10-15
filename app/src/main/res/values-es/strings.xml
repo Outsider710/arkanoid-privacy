@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 Juego Arkanoid</string>
+    <string name="game_coming_soon">¡Juego próximamente!</string>
+    <string name="show_ranking">Ver clasificación</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">¡Inicia sesión para jugar y seguir tus puntuaciones!</string>
+    <string name="login_title">Inicio de sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="sign_up">Registrarse</string>
+    <string name="play_as_guest">Jugar como invitado</string>
+    <string name="auth_features_title">Funciones de la aplicación:</string>
+    <string name="auth_features_text">• Guardar mejores puntuaciones\n• Clasificación global de jugadores\n• Arquitectura limpia\n• Autenticación Firebase\n• UI Jetpack Compose</string>
+    
+    <string name="ranking_title">🏆 Clasificación</string>
+    <string name="loading_ranking">Cargando clasificación…</string>
+    <string name="ranking_error_title">Error al cargar clasificación</string>
+    <string name="try_again">Intentar de nuevo</string>
+    <string name="no_scores_title">Sin puntuaciones</string>
+    <string name="no_scores_subtitle">¡Sé el primer jugador en la clasificación!</string>
+    <string name="level_prefix">Nivel</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">El correo electrónico y la contraseña son obligatorios</string>
+    <string name="error_sign_in_failed">Error al iniciar sesión</string>
+    <string name="error_sign_up_failed">Error al registrarse</string>
+    <string name="error_loading_ranking">Error al cargar clasificación</string>
+</resources>
+

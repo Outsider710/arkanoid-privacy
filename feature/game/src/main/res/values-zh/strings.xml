@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">摧毁所有砖块并进入下一关！</string>
+    <string name="start_game">开始游戏</string>
+    <string name="show_ranking">排行榜</string>
+    <string name="back_to_menu">返回菜单</string>
+    <string name="back">返回</string>
+    
+    <string name="settings_title">设置</string>
+    <string name="settings_sound">声音</string>
+    <string name="settings_vibration">振动</string>
+    <string name="settings_difficulty">难度</string>
+    <string name="settings_sound_effects">音效</string>
+    <string name="settings_sound_effects_desc">开启/关闭游戏声音</string>
+    <string name="settings_music">音乐</string>
+    <string name="settings_music_desc">开启/关闭背景音乐</string>
+    <string name="settings_vibration_desc">开启/关闭游戏中的振动</string>
+    <string name="settings_vibrations">振动</string>
+    <string name="settings_save">保存设置</string>
+    <string name="settings_logout">登出</string>
+    
+    <string name="game_over_title">游戏结束</string>
+    <string name="game_over_score_label">你的分数：</string>
+    <string name="game_over_time_label">游戏时间：%1$d秒</string>
+    
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    
+    <string name="hud_score">分数 %1$d</string>
+    <string name="hud_lives">生命 %1$d</string>
+    <string name="hud_level">关卡 %1$d</string>
+    <string name="hud_time">时间 %1$d</string>
+    
+    <string name="game_over">游戏结束</string>
+    <string name="game_over_score">分数</string>
+    <string name="game_over_time">时间 %1$d秒</string>
+    <string name="game_over_continue">继续</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">暂停</string>
+    <string name="pause_resume">继续</string>
+    <string name="pause_exit">退出</string>
+    
+    <string name="exit_dialog_title">退出游戏？</string>
+    <string name="exit_dialog_message">你的进度将丢失</string>
+    <string name="exit_dialog_yes">是</string>
+    <string name="exit_dialog_no">否</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">关卡+</string>
+    <string name="debug_add_ball">球+</string>
+    <string name="debug_add_life">生命+</string>
+    <string name="debug_remove_life">生命-</string>
+</resources>
+

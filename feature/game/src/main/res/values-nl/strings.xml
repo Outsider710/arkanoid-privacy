@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">Vernietig alle stenen en ga naar het volgende level!</string>
+    <string name="start_game">START SPEL</string>
+    <string name="show_ranking">RANGLIJST</string>
+    <string name="back_to_menu">Terug naar menu</string>
+    <string name="back">TERUG</string>
+    
+    <string name="settings_title">INSTELLINGEN</string>
+    <string name="settings_sound">GELUID</string>
+    <string name="settings_vibration">VIBRATIE</string>
+    <string name="settings_difficulty">MOEILIJKHEID</string>
+    <string name="settings_sound_effects">Geluidseffecten</string>
+    <string name="settings_sound_effects_desc">Spelgeluiden aan/uit</string>
+    <string name="settings_music">Muziek</string>
+    <string name="settings_music_desc">Achtergrondmuziek aan/uit</string>
+    <string name="settings_vibration_desc">Vibraties tijdens gameplay aan/uit</string>
+    <string name="settings_vibrations">Vibraties</string>
+    <string name="settings_save">OPSLAAN</string>
+    <string name="settings_logout">UITLOGGEN</string>
+    
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_over_score_label">Je score:</string>
+    <string name="game_over_time_label">Speeltijd: %1$ds</string>
+    
+    <string name="difficulty_easy">MAKKELIJK</string>
+    <string name="difficulty_medium">GEMIDDELD</string>
+    <string name="difficulty_hard">MOEILIJK</string>
+    
+    <string name="hud_score">SCORE %1$d</string>
+    <string name="hud_lives">LEVENS %1$d</string>
+    <string name="hud_level">LVL %1$d</string>
+    <string name="hud_time">TIJD %1$d</string>
+    
+    <string name="game_over">GAME OVER</string>
+    <string name="game_over_score">SCORE</string>
+    <string name="game_over_time">TIJD %1$ds</string>
+    <string name="game_over_continue">DOORGAAN</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">GEPAUZEERD</string>
+    <string name="pause_resume">HERVATTEN</string>
+    <string name="pause_exit">AFSLUITEN</string>
+    
+    <string name="exit_dialog_title">SPEL AFSLUITEN?</string>
+    <string name="exit_dialog_message">Je voortgang gaat verloren</string>
+    <string name="exit_dialog_yes">JA</string>
+    <string name="exit_dialog_no">NEE</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">LVL+</string>
+    <string name="debug_add_ball">BAL+</string>
+    <string name="debug_add_life">LEVEN+</string>
+    <string name="debug_remove_life">LEVEN-</string>
+</resources>
+

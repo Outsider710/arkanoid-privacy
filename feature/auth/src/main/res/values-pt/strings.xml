@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    <string name="auth_title">Arkanoid</string>
+    <string name="auth_subtitle">Faça login para começar o jogo</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Senha</string>
+    <string name="sign_in">Entrar</string>
+    <string name="sign_up">Cadastrar</string>
+    <string name="sign_out">Sair</string>
+    <string name="error_invalid_email">Endereço de email inválido</string>
+    <string name="error_invalid_password">A senha deve ter pelo menos 6 caracteres</string>
+    <string name="error_sign_in_failed">Falha ao entrar</string>
+    <string name="error_sign_up_failed">Falha ao cadastrar</string>
+    <string name="error_loading_ranking">Erro ao carregar classificação</string>
+    <string name="ranking_title">Classificação</string>
+    <string name="ranking_subtitle">Melhores pontuações dos jogadores</string>
+    <string name="refresh">Atualizar</string>
+    <string name="position">Posição</string>
+    <string name="player">Jogador</string>
+    <string name="score">Pontuação</string>
+    <string name="no_ranking_data">Sem dados de classificação</string>
+    <string name="loading">Carregando...</string>
+    <string name="login_title">Login</string>
+    <string name="play_as_guest">Jogar como convidado</string>
+    <string name="auth_features_title">Recursos da conta</string>
+    <string name="auth_features_text">Faça login para salvar pontuações e competir com outros jogadores</string>
+    <string name="error_required_fields">Todos os campos são obrigatórios</string>
+    <string name="ranking_error_title">Erro de classificação</string>
+    <string name="try_again">Tentar novamente</string>
+    <string name="no_scores_title">Sem pontuações</string>
+    <string name="no_scores_subtitle">Ninguém jogou ainda</string>
+    <string name="level_prefix">Nível</string>
+    <string name="points_suffix">pontos</string>
+    <string name="sign_up_title">Registro</string>
+    <string name="create_account">Criar conta</string>
+    <string name="sign_up_subtitle">Preencha o formulário para criar uma nova conta</string>
+    <string name="sign_up_form_title">Dados de registro</string>
+    <string name="display_name_hint">Nome de usuário</string>
+    <string name="create_account_button">Criar conta</string>
+    <string name="back_to_login">Voltar ao login</string>
+</resources>
+
+

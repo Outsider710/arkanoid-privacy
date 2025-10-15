@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arkanoid</string>
+    
+    <string name="game_title">🎮 Игра Арканоид</string>
+    <string name="game_coming_soon">Игра скоро!</string>
+    <string name="show_ranking">Посмотреть рейтинг</string>
+    
+    <string name="auth_title">🎮 Arkanoid</string>
+    <string name="auth_subtitle">Войдите, чтобы играть и отслеживать свои результаты!</string>
+    <string name="login_title">Вход</string>
+    <string name="email_hint">Электронная почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="sign_up">Зарегистрироваться</string>
+    <string name="play_as_guest">Играть как гость</string>
+    <string name="auth_features_title">Возможности приложения:</string>
+    <string name="auth_features_text">• Сохранение лучших результатов\n• Глобальный рейтинг игроков\n• Чистая архитектура\n• Аутентификация Firebase\n• UI Jetpack Compose</string>
+    
+    <string name="ranking_title">🏆 Рейтинг</string>
+    <string name="loading_ranking">Загрузка рейтинга…</string>
+    <string name="ranking_error_title">Ошибка загрузки рейтинга</string>
+    <string name="try_again">Попробовать снова</string>
+    <string name="no_scores_title">Нет результатов</string>
+    <string name="no_scores_subtitle">Станьте первым игроком в рейтинге!</string>
+    <string name="level_prefix">Уровень</string>
+    <string name="points_suffix">pts</string>
+    <string name="time_format">%1$d:%2$02d</string>
+    
+    <string name="error_required_fields">Требуются электронная почта и пароль</string>
+    <string name="error_sign_in_failed">Не удалось войти</string>
+    <string name="error_sign_up_failed">Не удалось зарегистрироваться</string>
+    <string name="error_loading_ranking">Не удалось загрузить рейтинг</string>
+</resources>
+

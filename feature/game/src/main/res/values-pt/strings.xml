@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="game_title">ARKANOID</string>
+    <string name="game_subtitle">RETRO ARCADE</string>
+    <string name="game_description">Destrua todos os tijolos e avance para o próximo nível!</string>
+    <string name="start_game">COMEÇAR JOGO</string>
+    <string name="show_ranking">CLASSIFICAÇÃO</string>
+    <string name="back_to_menu">Voltar ao menu</string>
+    <string name="back">VOLTAR</string>
+    
+    <string name="settings_title">CONFIGURAÇÕES</string>
+    <string name="settings_sound">SOM</string>
+    <string name="settings_vibration">VIBRAÇÃO</string>
+    <string name="settings_difficulty">DIFICULDADE</string>
+    <string name="settings_sound_effects">Efeitos sonoros</string>
+    <string name="settings_sound_effects_desc">Ativar/desativar sons do jogo</string>
+    <string name="settings_music">Música</string>
+    <string name="settings_music_desc">Ativar/desativar música de fundo</string>
+    <string name="settings_vibration_desc">Ativar/desativar vibrações durante o jogo</string>
+    <string name="settings_vibrations">Vibrações</string>
+    <string name="settings_save">SALVAR CONFIGURAÇÕES</string>
+    <string name="settings_logout">SAIR</string>
+    
+    <string name="game_over_title">GAME OVER</string>
+    <string name="game_over_score_label">Sua pontuação:</string>
+    <string name="game_over_time_label">Tempo jogado: %1$ds</string>
+    
+    <string name="difficulty_easy">FÁCIL</string>
+    <string name="difficulty_medium">MÉDIO</string>
+    <string name="difficulty_hard">DIFÍCIL</string>
+    
+    <string name="hud_score">PONTOS %1$d</string>
+    <string name="hud_lives">VIDAS %1$d</string>
+    <string name="hud_level">NÍV %1$d</string>
+    <string name="hud_time">TEMPO %1$d</string>
+    
+    <string name="game_over">GAME OVER</string>
+    <string name="game_over_score">PONTOS</string>
+    <string name="game_over_time">TEMPO %1$ds</string>
+    <string name="game_over_continue">CONTINUAR</string>
+    
+    <string name="button_back">X</string>
+    <string name="button_settings">⚙</string>
+    <string name="button_pause">II</string>
+    
+    <string name="pause_title">PAUSADO</string>
+    <string name="pause_resume">RETOMAR</string>
+    <string name="pause_exit">SAIR</string>
+    
+    <string name="exit_dialog_title">SAIR DO JOGO?</string>
+    <string name="exit_dialog_message">Seu progresso será perdido</string>
+    <string name="exit_dialog_yes">SIM</string>
+    <string name="exit_dialog_no">NÃO</string>
+    
+    <string name="debug_menu_title">DEBUG</string>
+    <string name="debug_level_up">NÍV+</string>
+    <string name="debug_add_ball">BOLA+</string>
+    <string name="debug_add_life">VIDA+</string>
+    <string name="debug_remove_life">VIDA-</string>
+</resources>
+
