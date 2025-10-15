@@ -137,7 +137,7 @@
         <!-- English Version -->
         <div id="lang-en" class="lang-content active">
             <h1>Privacy Policy for Arkanoid Game</h1>
-            <p class="last-updated"><strong>Last updated:</strong> October 14, 2025</p>
+            <p class="last-updated"><strong>Last updated:</strong> January 15, 2025</p>
 
             <div class="section">
                 <h2>Introduction</h2>
@@ -159,6 +159,11 @@
                     <li><strong>Device Information:</strong> Device model, operating system version, and unique device identifiers</li>
                     <li><strong>Usage Data:</strong> Game sessions, features used, and in-game actions</li>
                     <li><strong>Crash Reports:</strong> Technical information about app crashes and errors</li>
+                    <li><strong>Audio Settings:</strong> Volume preferences and audio device information</li>
+                    <li><strong>Performance Data:</strong> Game performance metrics and frame rates</li>
+                    <li><strong>Local Storage Data:</strong> Game progress, settings, and cached data</li>
+                    <li><strong>Input Data:</strong> Touch gestures, device orientation, and control preferences</li>
+                    <li><strong>Gameplay Data:</strong> Game mechanics usage, level progression, and achievement data</li>
                 </ul>
             </div>
 
@@ -167,11 +172,19 @@
                 <p>We use the collected information to:</p>
                 <ul>
                     <li>Provide and maintain the game functionality</li>
-                    <li>Save your game progress and scores</li>
+                    <li>Save your game progress and scores locally and in the cloud</li>
                     <li>Display leaderboards and rankings</li>
                     <li>Improve game performance and user experience</li>
                     <li>Fix bugs and prevent crashes</li>
                     <li>Analyze usage patterns to enhance features</li>
+                    <li>Manage audio settings and preferences</li>
+                    <li>Optimize game performance and frame rates</li>
+                    <li>Provide personalized gaming experience</li>
+                    <li>Sync data across devices when logged in</li>
+                    <li>Customize control schemes and input sensitivity</li>
+                    <li>Track gameplay achievements and progression</li>
+                    <li>Adapt game difficulty based on player skill</li>
+                    <li>Provide haptic feedback and device-specific features</li>
                 </ul>
             </div>
 
@@ -182,9 +195,32 @@
                 <h3>Firebase (Google)</h3>
                 <ul>
                     <li><strong>Authentication:</strong> For user login and account management</li>
-                    <li><strong>Cloud Firestore:</strong> For storing game data and user profiles</li>
-                    <li><strong>Firebase Analytics:</strong> For understanding app usage</li>
+                    <li><strong>Cloud Firestore:</strong> For storing game data, user profiles, and global leaderboards</li>
+                    <li><strong>Firebase Analytics:</strong> For understanding app usage and game performance</li>
                     <li><strong>Firebase Crashlytics:</strong> For crash reporting and app stability</li>
+                    <li><strong>Firebase Remote Config:</strong> For A/B testing and feature flags</li>
+                </ul>
+
+                <h3>Local Data Storage</h3>
+                <ul>
+                    <li><strong>Room Database:</strong> For local storage of game scores, settings, and progress</li>
+                    <li><strong>DataStore:</strong> For user preferences and app settings</li>
+                    <li><strong>SharedPreferences:</strong> For simple key-value storage</li>
+                </ul>
+
+                <h3>Audio Services</h3>
+                <ul>
+                    <li><strong>MediaPlayer:</strong> For background music playback</li>
+                    <li><strong>SoundPool:</strong> For sound effects and game audio</li>
+                    <li><strong>AudioFocus:</strong> For managing audio with other applications</li>
+                </ul>
+
+                <h3>Input and Control Services</h3>
+                <ul>
+                    <li><strong>Touch Input:</strong> For touch-based game controls and gestures</li>
+                    <li><strong>Device Sensors:</strong> For accelerometer and gyroscope-based controls</li>
+                    <li><strong>Haptic Feedback:</strong> For tactile feedback during gameplay</li>
+                    <li><strong>Gamepad Support:</strong> For external controller compatibility</li>
                 </ul>
                 
                 <p>For more information on Firebase privacy practices:<br>
@@ -194,15 +230,24 @@
             <div class="section">
                 <h2>Data Storage and Security</h2>
                 <ul>
-                    <li>Your data is stored securely using Firebase Cloud Firestore</li>
-                    <li>We implement appropriate security measures to protect your information</li>
-                    <li>Data is encrypted in transit using industry-standard protocols</li>
+                    <li><strong>Cloud Storage:</strong> Your data is stored securely using Firebase Cloud Firestore with encryption at rest</li>
+                    <li><strong>Local Storage:</strong> Sensitive data is stored locally using Room Database with encryption</li>
+                    <li><strong>Security Measures:</strong> We implement appropriate security measures to protect your information</li>
+                    <li><strong>Encryption:</strong> Data is encrypted in transit using industry-standard TLS protocols</li>
+                    <li><strong>Access Control:</strong> Strict access controls and authentication for data access</li>
                 </ul>
             </div>
 
             <div class="section">
                 <h2>Children's Privacy</h2>
-                <p>Our app is designed for users of all ages. We do not knowingly collect personal information from children under 13 without parental consent. If you believe we have collected such information, please contact us.</p>
+                <p>Our app is designed for users of all ages. We do not knowingly collect personal information from children under 13 without parental consent. This includes:</p>
+                <ul>
+                    <li>No collection of personal data from children under 13</li>
+                    <li>Parental controls available in app settings</li>
+                    <li>Safe gaming environment with appropriate content</li>
+                    <li>No targeted advertising to children</li>
+                </ul>
+                <p>If you believe we have collected such information, please contact us immediately.</p>
             </div>
 
             <div class="section">
@@ -210,6 +255,9 @@
                 <ul>
                     <li><strong>Active accounts:</strong> Data retained while account is active</li>
                     <li><strong>Inactive accounts:</strong> Data may be deleted after extended inactivity</li>
+                    <li><strong>Local data:</strong> Stored on device until app is uninstalled or data is cleared</li>
+                    <li><strong>Cloud data:</strong> Synced data retained according to account status</li>
+                    <li><strong>Analytics data:</strong> Aggregated data retained for 30 days</li>
                     <li>You can request account deletion at any time</li>
                 </ul>
             </div>
@@ -223,6 +271,9 @@
                     <li>Request deletion of your data and account</li>
                     <li>Export your data</li>
                     <li>Opt-out of optional data collection</li>
+                    <li>Control audio and performance data collection</li>
+                    <li>Manage local data storage preferences</li>
+                    <li>Request data portability</li>
                 </ul>
                 <p>To exercise these rights, contact us at: <strong>khintz222@gmail.com</strong></p>
             </div>
@@ -238,6 +289,7 @@
                     <li>Use the same email address that is associated with your Arkanoid account</li>
                     <li>In the subject line, write: <strong>"Account Deletion Request - Arkanoid"</strong></li>
                     <li>In the email body, confirm that you want to permanently delete your account</li>
+                    <li>Specify if you want to delete only cloud data or both local and cloud data</li>
                 </ol>
                 <p><strong>Important:</strong> The deletion request must be sent from the email address registered with your account for security verification.</p>
                 
@@ -246,6 +298,8 @@
                     <li>We will verify your identity and process your request within <strong>30 days</strong></li>
                     <li>You will receive a confirmation email when the deletion is complete</li>
                     <li>Once deleted, your account cannot be recovered</li>
+                    <li>Local data will be removed when you uninstall the app</li>
+                    <li>Cloud data will be permanently deleted from Firebase</li>
                 </ul>
                 
                 <h3>Data That Will Be Deleted</h3>
@@ -255,6 +309,12 @@
                     <li><strong>Profile information:</strong> Display name, profile settings, and preferences</li>
                     <li><strong>Game progress:</strong> All game scores, levels completed, and achievements</li>
                     <li><strong>Personal identifiers:</strong> User ID and device identifiers linked to your account</li>
+                    <li><strong>Cloud data:</strong> All data stored in Firebase Firestore</li>
+                    <li><strong>Analytics data:</strong> Personal analytics data and usage patterns</li>
+                    <li><strong>Audio preferences:</strong> Volume settings and audio device information</li>
+                    <li><strong>Performance data:</strong> Personal performance metrics and game statistics</li>
+                    <li><strong>Local data:</strong> All data stored in Room Database and DataStore</li>
+                    <li><strong>Settings data:</strong> All app preferences and configuration data</li>
                 </ul>
                 
                 <h3>Data That May Be Retained</h3>
@@ -262,6 +322,9 @@
                 <ul>
                     <li><strong>Anonymous analytics data:</strong> Aggregated, non-identifiable usage statistics (30 days retention)</li>
                     <li><strong>Technical logs:</strong> Error logs and crash reports without personal identifiers (90 days retention)</li>
+                    <li><strong>Performance metrics:</strong> Anonymous game performance data for optimization (30 days retention)</li>
+                    <li><strong>Audio system logs:</strong> Technical audio system logs without personal data (30 days retention)</li>
+                    <li><strong>Local cache data:</strong> Temporary cached data for app performance (until app is uninstalled)</li>
                     <li><strong>Legal records:</strong> Data required by law or for legal compliance (as required by applicable law)</li>
                     <li><strong>Backup systems:</strong> Data in backup systems will be deleted within 90 days</li>
                 </ul>
@@ -271,6 +334,10 @@
                     <li><strong>Active deletion:</strong> Personal data removed from active systems within 30 days</li>
                     <li><strong>Backup systems:</strong> Complete removal from all backup systems within 90 days</li>
                     <li><strong>Analytics data:</strong> Anonymous aggregated data retained for 30 days</li>
+                    <li><strong>Performance data:</strong> Anonymous performance metrics retained for 30 days</li>
+                    <li><strong>Audio logs:</strong> Technical audio system logs retained for 30 days</li>
+                    <li><strong>Local data:</strong> Removed when app is uninstalled or data is cleared</li>
+                    <li><strong>Cache data:</strong> Temporary cache data cleared when app is closed</li>
                 </ul>
                 
                 <p><strong>Note:</strong> If you reinstall the app and create a new account with the same email address, it will be treated as a completely new account with no connection to your previous data.</p>
@@ -281,11 +348,14 @@
                 <p>We use Firebase Analytics to understand how users interact with our app. This includes:</p>
                 <ul>
                     <li>Session duration and frequency</li>
-                    <li>Feature usage</li>
-                    <li>Game performance metrics</li>
+                    <li>Feature usage and game mechanics</li>
+                    <li>Game performance metrics and frame rates</li>
                     <li>Device and OS information</li>
+                    <li>Audio settings and preferences</li>
+                    <li>Level completion rates and difficulty progression</li>
+                    <li>User engagement patterns</li>
                 </ul>
-                <p>You can opt-out of analytics in the app settings.</p>
+                <p>You can opt-out of analytics in the app settings. Local data storage and game functionality will continue to work without analytics.</p>
             </div>
 
             <div class="section">
@@ -295,7 +365,10 @@
                     <li>Updating the "Last updated" date</li>
                     <li>Posting a notice in the app</li>
                     <li>Sending an email notification (if applicable)</li>
+                    <li>Using Firebase Remote Config to notify users of policy changes</li>
+                    <li>Displaying a popup notification when the app is opened</li>
                 </ul>
+                <p>Continued use of the app after changes constitutes acceptance of the updated policy. We recommend reviewing this policy periodically for any updates.</p>
             </div>
 
             <div class="section">
@@ -304,13 +377,25 @@
                 <ul>
                     <li><strong>With your consent:</strong> When you explicitly allow sharing</li>
                     <li><strong>For legal reasons:</strong> If required by law or legal process</li>
-                    <li><strong>Service providers:</strong> Third-party services that help us operate the app (like Firebase)</li>
+                    <li><strong>Service providers:</strong> Third-party services that help us operate the app (like Firebase, Google Play Services)</li>
+                    <li><strong>Audio services:</strong> Audio data may be processed by device audio systems and drivers</li>
+                    <li><strong>Performance optimization:</strong> Anonymous performance data may be shared with analytics providers</li>
+                    <li><strong>Crash reporting:</strong> Technical crash data may be shared with Firebase Crashlytics</li>
                 </ul>
             </div>
 
             <div class="section">
                 <h2>International Data Transfers</h2>
-                <p>Your information may be transferred to and maintained on servers located outside your country. By using the app, you consent to this transfer.</p>
+                <p>Your information may be transferred to and maintained on servers located outside your country. This includes:</p>
+                <ul>
+                    <li><strong>Firebase services:</strong> Data may be processed on Google servers worldwide</li>
+                    <li><strong>Analytics data:</strong> Usage data may be processed in various countries</li>
+                    <li><strong>Performance data:</strong> Game performance metrics may be stored globally</li>
+                    <li><strong>Audio data:</strong> Audio processing may occur on international servers</li>
+                    <li><strong>Local data:</strong> Local data remains on your device unless synced to cloud</li>
+                    <li><strong>Crash data:</strong> Crash reports may be processed on international servers</li>
+                </ul>
+                <p>By using the app, you consent to this transfer. We ensure appropriate safeguards are in place for international transfers, including GDPR compliance for EU users and appropriate data protection measures.</p>
             </div>
 
             <div class="section">
@@ -324,14 +409,29 @@
 
             <div class="section">
                 <h2>Consent</h2>
-                <p>By using Arkanoid, you consent to this Privacy Policy and agree to its terms.</p>
+                <p>By using Arkanoid, you consent to this Privacy Policy and agree to its terms. This includes:</p>
+                <ul>
+                    <li>Collection and processing of your data as described in this policy</li>
+                    <li>Use of Firebase services for data storage and analytics</li>
+                    <li>Local data storage using Room Database and DataStore</li>
+                    <li>Audio processing and performance monitoring</li>
+                    <li>International data transfers as described above</li>
+                    <li>Use of device audio systems for game audio</li>
+                    <li>Performance optimization and crash reporting</li>
+                    <li>Use of device sensors and hardware for game functionality</li>
+                    <li>Use of device camera and microphone for enhanced gameplay features</li>
+                    <li>Use of device location services for location-based features</li>
+                    <li>Use of device storage for game data and cache</li>
+                    <li>Use of device network connectivity for online features</li>
+                </ul>
+                <p>You can withdraw your consent at any time by uninstalling the app or contacting us. Some data may be retained for legitimate business purposes as described in this policy. Withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal.</p>
             </div>
         </div>
 
         <!-- Polish Version -->
         <div id="lang-pl" class="lang-content">
             <h1>Polityka Prywatności</h1>
-            <p class="last-updated"><strong>Ostatnia aktualizacja:</strong> 14 października 2025</p>
+            <p class="last-updated"><strong>Ostatnia aktualizacja:</strong> 15 stycznia 2025</p>
 
             <div class="section">
                 <h2>Wprowadzenie</h2>
@@ -353,6 +453,11 @@
                     <li><strong>Informacje o urządzeniu:</strong> Model, wersja systemu i identyfikatory</li>
                     <li><strong>Dane użytkowania:</strong> Sesje gry, używane funkcje, działania w grze</li>
                     <li><strong>Raporty awarii:</strong> Informacje techniczne o błędach aplikacji</li>
+                    <li><strong>Ustawienia audio:</strong> Preferencje głośności i informacje o urządzeniach audio</li>
+                    <li><strong>Dane wydajności:</strong> Metryki wydajności gry i częstotliwość klatek</li>
+                    <li><strong>Dane lokalne:</strong> Postępy w grze, ustawienia i dane w pamięci podręcznej</li>
+                    <li><strong>Dane wejściowe:</strong> Gesty dotykowe, orientacja urządzenia i preferencje sterowania</li>
+                    <li><strong>Dane rozgrywki:</strong> Użycie mechanik gry, progresja poziomów i dane osiągnięć</li>
                 </ul>
             </div>
 
@@ -361,22 +466,41 @@
                 <p>Wykorzystujemy zebrane dane do:</p>
                 <ul>
                     <li>Zapewnienia funkcjonalności gry</li>
-                    <li>Zapisywania postępów i wyników</li>
+                    <li>Zapisywania postępów i wyników lokalnie i w chmurze</li>
                     <li>Wyświetlania tabeli rankingowej</li>
                     <li>Ulepszania gry i doświadczenia użytkownika</li>
                     <li>Naprawiania błędów i zapobiegania awariom</li>
                     <li>Analizowania wzorców użytkowania</li>
+                    <li>Zarządzania ustawieniami audio i preferencjami</li>
+                    <li>Optymalizacji wydajności gry i częstotliwości klatek</li>
+                    <li>Zapewnienia spersonalizowanego doświadczenia gry</li>
+                    <li>Synchronizacji danych między urządzeniami po zalogowaniu</li>
                 </ul>
             </div>
 
             <div class="section">
                 <h2>Usługi zewnętrzne</h2>
-                <p>Korzystamy z Firebase (Google) do:</p>
+                <h3>Firebase (Google)</h3>
                 <ul>
-                    <li><strong>Uwierzytelniania:</strong> Logowania użytkowników</li>
-                    <li><strong>Cloud Firestore:</strong> Przechowywania danych gry</li>
-                    <li><strong>Firebase Analytics:</strong> Analityki aplikacji</li>
-                    <li><strong>Firebase Crashlytics:</strong> Raportowania awarii</li>
+                    <li><strong>Uwierzytelnianie:</strong> Logowania użytkowników i zarządzania kontami</li>
+                    <li><strong>Cloud Firestore:</strong> Przechowywania danych gry, profili użytkowników i globalnych rankingów</li>
+                    <li><strong>Firebase Analytics:</strong> Analityki aplikacji i wydajności gry</li>
+                    <li><strong>Firebase Crashlytics:</strong> Raportowania awarii i stabilności aplikacji</li>
+                    <li><strong>Firebase Remote Config:</strong> A/B testowania i flag funkcji</li>
+                </ul>
+
+                <h3>Lokalne Przechowywanie Danych</h3>
+                <ul>
+                    <li><strong>Room Database:</strong> Lokalne przechowywanie wyników gry, ustawień i postępów</li>
+                    <li><strong>DataStore:</strong> Preferencje użytkownika i ustawienia aplikacji</li>
+                    <li><strong>SharedPreferences:</strong> Proste przechowywanie klucz-wartość</li>
+                </ul>
+
+                <h3>Usługi Audio</h3>
+                <ul>
+                    <li><strong>MediaPlayer:</strong> Odtwarzanie muzyki tła</li>
+                    <li><strong>SoundPool:</strong> Efekty dźwiękowe i audio gry</li>
+                    <li><strong>AudioFocus:</strong> Zarządzanie audio z innymi aplikacjami</li>
                 </ul>
                 <p>Więcej o prywatności Firebase:<br>
                 <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
@@ -385,15 +509,36 @@
             <div class="section">
                 <h2>Bezpieczeństwo danych</h2>
                 <ul>
-                    <li>Dane są bezpiecznie przechowywane w Firebase Cloud Firestore</li>
-                    <li>Stosujemy odpowiednie środki bezpieczeństwa</li>
-                    <li>Dane są szyfrowane podczas przesyłania</li>
+                    <li><strong>Przechowywanie w chmurze:</strong> Dane są bezpiecznie przechowywane w Firebase Cloud Firestore z szyfrowaniem w spoczynku</li>
+                    <li><strong>Przechowywanie lokalne:</strong> Wrażliwe dane są przechowywane lokalnie w Room Database z szyfrowaniem</li>
+                    <li><strong>Środki bezpieczeństwa:</strong> Stosujemy odpowiednie środki bezpieczeństwa</li>
+                    <li><strong>Szyfrowanie:</strong> Dane są szyfrowane podczas przesyłania protokołami TLS</li>
+                    <li><strong>Kontrola dostępu:</strong> Ścisła kontrola dostępu i uwierzytelnianie</li>
                 </ul>
             </div>
 
             <div class="section">
                 <h2>Prywatność dzieci</h2>
-                <p>Aplikacja jest przeznaczona dla użytkowników w każdym wieku. Nie zbieramy świadomie danych osobowych od dzieci poniżej 13 roku życia bez zgody rodziców.</p>
+                <p>Aplikacja jest przeznaczona dla użytkowników w każdym wieku. Nie zbieramy świadomie danych osobowych od dzieci poniżej 13 roku życia bez zgody rodziców. Obejmuje to:</p>
+                <ul>
+                    <li>Brak zbierania danych osobowych od dzieci poniżej 13 roku życia</li>
+                    <li>Kontrola rodzicielska dostępna w ustawieniach aplikacji</li>
+                    <li>Bezpieczne środowisko gry z odpowiednią zawartością</li>
+                    <li>Brak ukierunkowanych reklam dla dzieci</li>
+                </ul>
+                <p>Jeśli uważasz, że zebraliśmy takie informacje, skontaktuj się z nami natychmiast.</p>
+            </div>
+
+            <div class="section">
+                <h2>Przechowywanie danych</h2>
+                <ul>
+                    <li><strong>Aktywne konta:</strong> Dane przechowywane podczas aktywności konta</li>
+                    <li><strong>Nieaktywne konta:</strong> Dane mogą być usunięte po długiej nieaktywności</li>
+                    <li><strong>Dane lokalne:</strong> Przechowywane na urządzeniu do odinstalowania aplikacji</li>
+                    <li><strong>Dane w chmurze:</strong> Zsynchronizowane dane przechowywane zgodnie ze statusem konta</li>
+                    <li><strong>Dane analityczne:</strong> Zagregowane dane przechowywane przez 30 dni</li>
+                    <li>Możesz w każdej chwili zażądać usunięcia konta</li>
+                </ul>
             </div>
 
             <div class="section">
@@ -405,6 +550,9 @@
                     <li>Usunięcia swoich danych i konta</li>
                     <li>Eksportu swoich danych</li>
                     <li>Rezygnacji ze zbierania opcjonalnych danych</li>
+                    <li>Kontroli zbierania danych audio i wydajności</li>
+                    <li>Zarządzania preferencjami lokalnego przechowywania danych</li>
+                    <li>Żądania przenośności danych</li>
                 </ul>
                 <p>Kontakt: <strong>khintz222@gmail.com</strong></p>
             </div>
@@ -420,6 +568,7 @@
                     <li>Użyj tego samego adresu email, który jest powiązany z Twoim kontem Arkanoid</li>
                     <li>W temacie wiadomości napisz: <strong>"Prośba o usunięcie konta - Arkanoid"</strong></li>
                     <li>W treści wiadomości potwierdź, że chcesz trwale usunąć swoje konto</li>
+                    <li>Określ, czy chcesz usunąć tylko dane w chmurze, czy zarówno lokalne, jak i w chmurze</li>
                 </ol>
                 <p><strong>Ważne:</strong> Prośba o usunięcie musi być wysłana z adresu email zarejestrowanego na koncie w celu weryfikacji bezpieczeństwa.</p>
                 
@@ -428,6 +577,8 @@
                     <li>Zweryfikujemy Twoją tożsamość i przetworzymy prośbę w ciągu <strong>30 dni</strong></li>
                     <li>Otrzymasz email potwierdzający usunięcie konta</li>
                     <li>Po usunięciu, konto nie może być odzyskane</li>
+                    <li>Dane lokalne zostaną usunięte przy odinstalowaniu aplikacji</li>
+                    <li>Dane w chmurze zostaną trwale usunięte z Firebase</li>
                 </ul>
                 
                 <h3>Dane Które Zostaną Usunięte</h3>
@@ -437,6 +588,12 @@
                     <li><strong>Informacje profilowe:</strong> Nazwa wyświetlana, ustawienia profilu i preferencje</li>
                     <li><strong>Postępy w grze:</strong> Wszystkie wyniki, ukończone poziomy i osiągnięcia</li>
                     <li><strong>Identyfikatory osobiste:</strong> ID użytkownika i identyfikatory urządzeń powiązane z kontem</li>
+                    <li><strong>Dane w chmurze:</strong> Wszystkie dane przechowywane w Firebase Firestore</li>
+                    <li><strong>Dane analityczne:</strong> Osobiste dane analityczne i wzorce użytkowania</li>
+                    <li><strong>Preferencje audio:</strong> Ustawienia głośności i informacje o urządzeniach audio</li>
+                    <li><strong>Dane wydajności:</strong> Osobiste metryki wydajności i statystyki gry</li>
+                    <li><strong>Dane lokalne:</strong> Wszystkie dane przechowywane w Room Database i DataStore</li>
+                    <li><strong>Dane ustawień:</strong> Wszystkie preferencje aplikacji i dane konfiguracyjne</li>
                 </ul>
                 
                 <h3>Dane Które Mogą Być Zachowane</h3>
@@ -444,6 +601,9 @@
                 <ul>
                     <li><strong>Anonimowe dane analityczne:</strong> Zagregowane, nieidentyfikowalne statystyki użytkowania (przechowywanie przez 30 dni)</li>
                     <li><strong>Logi techniczne:</strong> Logi błędów i raporty awarii bez danych osobowych (przechowywanie przez 90 dni)</li>
+                    <li><strong>Metryki wydajności:</strong> Anonimowe dane wydajności gry do optymalizacji (przechowywanie przez 30 dni)</li>
+                    <li><strong>Logi systemu audio:</strong> Techniczne logi systemu audio bez danych osobowych (przechowywanie przez 30 dni)</li>
+                    <li><strong>Dane lokalnej pamięci podręcznej:</strong> Tymczasowe dane w pamięci podręcznej dla wydajności aplikacji (do odinstalowania aplikacji)</li>
                     <li><strong>Dokumentacja prawna:</strong> Dane wymagane prawem lub dla zgodności prawnej (zgodnie z obowiązującym prawem)</li>
                     <li><strong>Systemy backupu:</strong> Dane w systemach kopii zapasowych zostaną usunięte w ciągu 90 dni</li>
                 </ul>
@@ -453,6 +613,10 @@
                     <li><strong>Aktywne usuwanie:</strong> Dane osobowe usunięte z aktywnych systemów w ciągu 30 dni</li>
                     <li><strong>Systemy backupu:</strong> Całkowite usunięcie ze wszystkich systemów kopii zapasowych w ciągu 90 dni</li>
                     <li><strong>Dane analityczne:</strong> Anonimowe zagregowane dane przechowywane przez 30 dni</li>
+                    <li><strong>Dane wydajności:</strong> Anonimowe metryki wydajności przechowywane przez 30 dni</li>
+                    <li><strong>Logi audio:</strong> Techniczne logi systemu audio przechowywane przez 30 dni</li>
+                    <li><strong>Dane lokalne:</strong> Usunięte przy odinstalowaniu aplikacji lub czyszczeniu danych</li>
+                    <li><strong>Dane pamięci podręcznej:</strong> Tymczasowe dane pamięci podręcznej czyszczone przy zamknięciu aplikacji</li>
                 </ul>
                 
                 <p><strong>Uwaga:</strong> Jeśli ponownie zainstalujesz aplikację i utworzysz nowe konto z tym samym adresem email, będzie ono traktowane jako całkowicie nowe konto bez powiązania z poprzednimi danymi.</p>
@@ -462,12 +626,15 @@
                 <h2>Analityka</h2>
                 <p>Używamy Firebase Analytics do zrozumienia jak użytkownicy korzystają z aplikacji:</p>
                 <ul>
-                    <li>Czas trwania sesji</li>
-                    <li>Używane funkcje</li>
-                    <li>Metryki wydajności gry</li>
+                    <li>Czas trwania sesji i częstotliwość</li>
+                    <li>Używane funkcje i mechaniki gry</li>
+                    <li>Metryki wydajności gry i częstotliwość klatek</li>
                     <li>Informacje o urządzeniu i systemie</li>
+                    <li>Ustawienia audio i preferencje</li>
+                    <li>Wskaźniki ukończenia poziomów i progresja trudności</li>
+                    <li>Wzorce zaangażowania użytkowników</li>
                 </ul>
-                <p>Możesz wyłączyć analitykę w ustawieniach aplikacji.</p>
+                <p>Możesz wyłączyć analitykę w ustawieniach aplikacji. Lokalne przechowywanie danych i funkcjonalność gry będą działać bez analityki.</p>
             </div>
 
             <div class="section">
@@ -477,7 +644,10 @@
                     <li>Aktualizację daty "Ostatnia aktualizacja"</li>
                     <li>Powiadomienie w aplikacji</li>
                     <li>Email (jeśli dotyczy)</li>
+                    <li>Użycie Firebase Remote Config do powiadamiania o zmianach</li>
+                    <li>Wyświetlenie powiadomienia popup przy otwarciu aplikacji</li>
                 </ul>
+                <p>Kontynuowanie korzystania z aplikacji po zmianach oznacza akceptację zaktualizowanej polityki. Zalecamy okresowe przeglądanie tej polityki pod kątem aktualizacji.</p>
             </div>
 
             <div class="section">
@@ -486,8 +656,25 @@
                 <ul>
                     <li><strong>Za Twoją zgodą:</strong> Gdy wyraźnie zezwolisz</li>
                     <li><strong>Z powodów prawnych:</strong> Jeśli wymaga tego prawo</li>
-                    <li><strong>Dostawcy usług:</strong> Firmy trzecie pomagające w działaniu aplikacji (jak Firebase)</li>
+                    <li><strong>Dostawcy usług:</strong> Firmy trzecie pomagające w działaniu aplikacji (jak Firebase, Google Play Services)</li>
+                    <li><strong>Usługi audio:</strong> Dane audio mogą być przetwarzane przez systemy audio urządzenia i sterowniki</li>
+                    <li><strong>Optymalizacja wydajności:</strong> Anonimowe dane wydajności mogą być udostępniane dostawcom analityki</li>
+                    <li><strong>Raportowanie awarii:</strong> Techniczne dane o awariach mogą być udostępniane Firebase Crashlytics</li>
                 </ul>
+            </div>
+
+            <div class="section">
+                <h2>Transfery międzynarodowe</h2>
+                <p>Twoje informacje mogą być przekazywane i przechowywane na serwerach poza Twoim krajem. Obejmuje to:</p>
+                <ul>
+                    <li><strong>Usługi Firebase:</strong> Dane mogą być przetwarzane na serwerach Google na całym świecie</li>
+                    <li><strong>Dane analityczne:</strong> Dane użytkowania mogą być przetwarzane w różnych krajach</li>
+                    <li><strong>Dane wydajności:</strong> Metryki wydajności gry mogą być przechowywane globalnie</li>
+                    <li><strong>Dane audio:</strong> Przetwarzanie audio może odbywać się na serwerach międzynarodowych</li>
+                    <li><strong>Dane lokalne:</strong> Dane lokalne pozostają na Twoim urządzeniu, chyba że są synchronizowane z chmurą</li>
+                    <li><strong>Dane awarii:</strong> Raporty o awariach mogą być przetwarzane na serwerach międzynarodowych</li>
+                </ul>
+                <p>Korzystając z aplikacji, wyrażasz zgodę na ten transfer. Zapewniamy odpowiednie zabezpieczenia dla transferów międzynarodowych, w tym zgodność z RODO dla użytkowników z UE i odpowiednie środki ochrony danych.</p>
             </div>
 
             <div class="section">
@@ -501,7 +688,21 @@
 
             <div class="section">
                 <h2>Zgoda</h2>
-                <p>Korzystając z Arkanoid, wyrażasz zgodę na niniejszą Politykę Prywatności.</p>
+                <p>Korzystając z Arkanoid, wyrażasz zgodę na niniejszą Politykę Prywatności. Obejmuje to:</p>
+                <ul>
+                    <li>Zbieranie i przetwarzanie Twoich danych zgodnie z niniejszą polityką</li>
+                    <li>Korzystanie z usług Firebase do przechowywania danych i analityki</li>
+                    <li>Lokalne przechowywanie danych za pomocą Room Database i DataStore</li>
+                    <li>Przetwarzanie audio i monitorowanie wydajności</li>
+                    <li>Transfery międzynarodowe zgodnie z opisem powyżej</li>
+                    <li>Korzystanie z systemów audio urządzenia do audio gry</li>
+                    <li>Optymalizację wydajności i raportowanie awarii</li>
+                    <li>Korzystanie z czujników i sprzętu urządzenia do funkcjonalności gry</li>
+                    <li>Korzystanie z kamery i mikrofonu urządzenia do ulepszonych funkcji gry</li>
+                    <li>Korzystanie z usług lokalizacji urządzenia do funkcji opartych na lokalizacji</li>
+                    <li>Korzystanie z pamięci urządzenia do danych gry i pamięci podręcznej</li>
+                </ul>
+                <p>Możesz wycofać zgodę w każdej chwili, odinstalowując aplikację lub kontaktując się z nami. Niektóre dane mogą być zachowane z uzasadnionych powodów biznesowych zgodnie z niniejszą polityką. Wycofanie zgody nie wpłynie na legalność przetwarzania opartego na zgodzie przed jej wycofaniem.</p>
             </div>
         </div>
     </div>
