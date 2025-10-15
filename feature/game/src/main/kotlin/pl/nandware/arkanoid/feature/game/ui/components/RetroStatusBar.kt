@@ -1,6 +1,6 @@
 package pl.nandware.arkanoid.feature.game.ui.components
 
-import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -18,8 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -37,17 +36,19 @@ fun RetroStatusBar(
     level: Int,
     modifier: Modifier = Modifier
 ) {
-    Box(
-        modifier = modifier
-            .fillMaxWidth()
-            .height(60.dp)
-    ) {
-        Image(
-            painter = painterResource(R.drawable.status_bar_background),
-            contentDescription = null,
-            modifier = Modifier.fillMaxSize(),
-            contentScale = ContentScale.Crop
-        )
+        Box(
+            modifier = modifier
+                .fillMaxWidth()
+                .height(60.dp)
+                .background(
+                    brush = Brush.verticalGradient(
+                        colors = listOf(
+                            Color(0xFF000033), // Ciemny niebieski
+                            Color(0xFF000066)  // Jeszcze ciemniejszy niebieski
+                        )
+                    )
+                )
+        ) {
         
         Row(
             modifier = Modifier
@@ -107,11 +108,10 @@ fun RetroStatusBar(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     repeat(lives) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_retro_heart),
-                            contentDescription = null,
-                            modifier = Modifier.size(20.dp),
-                            tint = Color(0xFFFF0000)
+                        Box(
+                            modifier = Modifier
+                                .size(20.dp)
+                                .background(Color.Red, androidx.compose.foundation.shape.CircleShape)
                         )
                         if (it < lives - 1) {
                             Spacer(modifier = Modifier.width(4.dp))
@@ -125,11 +125,10 @@ fun RetroStatusBar(
                 Row(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Icon(
-                        painter = painterResource(R.drawable.ic_retro_level),
-                        contentDescription = null,
-                        modifier = Modifier.size(20.dp),
-                        tint = Color(0xFF00FF00)
+                    Box(
+                        modifier = Modifier
+                            .size(20.dp)
+                            .background(Color.Green, androidx.compose.foundation.shape.RoundedCornerShape(4.dp))
                     )
                     Spacer(modifier = Modifier.width(4.dp))
                     Text(

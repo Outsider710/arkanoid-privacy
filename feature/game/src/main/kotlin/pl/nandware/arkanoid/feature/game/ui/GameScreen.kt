@@ -165,7 +165,7 @@ fun GameScreen(
                     contentPadding = androidx.compose.foundation.layout.PaddingValues(0.dp)
                 ) {
                     Icon(
-                        painter = painterResource(id = R.drawable.ic_settings),
+                        painter = painterResource(id = R.drawable.ic_retro_settings),
                         contentDescription = "Settings",
                         tint = Color.White,
                         modifier = Modifier.size(28.dp)
@@ -244,7 +244,7 @@ fun GameScreen(
                     isPrimary = false,
                     icon = {
                         Icon(
-                            painter = painterResource(R.drawable.ic_retro_star),
+                            painter = painterResource(R.drawable.ic_retro_play),
                             contentDescription = null,
                             tint = Color.Black
                         )
