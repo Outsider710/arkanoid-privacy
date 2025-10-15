@@ -1,6 +1,6 @@
 package pl.nandware.arkanoid.feature.game.ui.components
 
-import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -17,8 +17,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -49,13 +48,24 @@ fun RetroButton(
         Box(
             modifier = Modifier
                 .padding(horizontal = 16.dp, vertical = 8.dp)
+                .background(
+                    brush = if (isPrimary) {
+                        Brush.verticalGradient(
+                            colors = listOf(
+                                Color(0xFFFFD700), // Złoty
+                                Color(0xFFFFA500)  // Pomarańczowy
+                            )
+                        )
+                    } else {
+                        Brush.verticalGradient(
+                            colors = listOf(
+                                Color(0xFF00BFFF), // Niebieski
+                                Color(0xFF0080FF)  // Ciemniejszy niebieski
+                            )
+                        )
+                    }
+                )
         ) {
-            Image(
-                painter = painterResource(backgroundDrawable),
-                contentDescription = null,
-                modifier = Modifier.fillMaxSize(),
-                contentScale = ContentScale.Crop
-            )
             Row(
                 verticalAlignment = Alignment.CenterVertically
             ) {
