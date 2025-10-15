@@ -1,15 +1,33 @@
 root = true
 
-[*.{kt,kts}]
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
 indent_style = space
 indent_size = 4
-end_of_line = lf
-charset = utf-8
-trim_trailing_whitespace = true
-insert_final_newline = true
 
 [*.{kt,kts}]
-# Ktlint rules
-ktlint_standard_function-naming = enabled
-ktlint_standard_compose-function-naming = enabled
-ktlint_standard_wildcard-imports = disabled
+indent_size = 4
+continuation_indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{xml,html}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.{json,js,ts}]
+indent_size = 2
+
+[*.{gradle,gradle.kts}]
+indent_size = 4
+
+[*.{properties}]
+indent_size = 4
