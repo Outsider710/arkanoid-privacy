@@ -65,6 +65,13 @@ junit5 = "5.10.2"
 mockk = "1.13.10"
 espresso = "3.6.1"
 composeTest = "1.6.8"
+cucumber = "7.15.0"
+
+# Game Engine
+opengl = "1.0.0"
+
+# Input & Controls
+haptic = "1.0.0"
 
 # LeakCanary
 leakcanary = "2.14"
@@ -145,6 +152,9 @@ espresso-core = { group = "androidx.test.espresso", name = "espresso-core", vers
 espresso-contrib = { group = "androidx.test.espresso", name = "espresso-contrib", version.ref = "espresso" }
 compose-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4", version.ref = "composeTest" }
 compose-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest", version.ref = "composeTest" }
+cucumber-java = { group = "io.cucumber", name = "cucumber-java", version.ref = "cucumber" }
+cucumber-junit = { group = "io.cucumber", name = "cucumber-junit", version.ref = "cucumber" }
+cucumber-picocontainer = { group = "io.cucumber", name = "cucumber-picocontainer", version.ref = "cucumber" }
 
 # OpenGL ES is built into Android
 

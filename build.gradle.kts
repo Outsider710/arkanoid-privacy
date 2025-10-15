@@ -11,3 +11,12 @@ plugins {
     alias(libs.plugins.ksp) apply false
 }
 
+// Configure all projects
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
